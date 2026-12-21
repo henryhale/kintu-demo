@@ -5,9 +5,9 @@ description = "Chat in Luganda with henryhale/Kintu-1.0-39M."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
-    "streamlit>=1.61.1",
-    "torch>=2.15.0",
-    "transformers>=5.22.1",
+    "streamlit>=1.68.0",
+    "torch>=2.16.0",
+    "transformers>=5.27.1",
 ]
 
 [tool.uv]
